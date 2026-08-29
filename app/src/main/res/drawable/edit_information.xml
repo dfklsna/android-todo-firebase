@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 전체 배경 (투명) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+
+    <!-- 아래 선 -->
+    <item android:top="48dp"> <!-- 선 위치 조정 -->
+        <shape android:shape="rectangle">
+            <size android:height="1dp"/>
+            <solid android:color="#D7D8DC"/> <!-- 선 색상 -->
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,46 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white">
+
+    <TextView
+        android:id ="@+id/tv_main_logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="투두리스트"
+        android:textAppearance="@style/Intro_log"
+        android:layout_marginTop="250dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <Button
+        android:id="@+id/btn_login"
+        style="@style/Button_Title"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="75dp"
+        android:background="#e9ecef"
+        android:text="로그인"
+        app:layout_constraintTop_toBottomOf="@id/tv_main_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+
+    <Button
+        android:id="@+id/btn_join"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        style="@style/Button_Title"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:text="회원가입"
+        android:background="#e9ecef"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_login"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@android:color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 제목 -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:hint="제목 입력"
+            android:textAppearance="@style/Button_Title"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:background="@android:color/transparent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- 간격 최소화 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"/>
+
+        <!-- 내용 -->
+        <EditText
+            android:id="@+id/etContent"
+            android:hint="내용 입력"
+            android:textAppearance="@style/Button_Title"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:minLines="3"
+            android:gravity="top"
+            android:padding="8dp"
+            android:background="@android:color/transparent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- 구분선 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 버튼 영역 -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 삭제 버튼 (수정 모드에서만 보임) -->
+            <TextView
+                android:id="@+id/btnDelete"
+                android:text="삭제"
+                android:textColor="#FF3B30"
+                android:textSize="16sp"
+                android:padding="8dp"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- 저장 버튼 -->
+            <TextView
+                android:id="@+id/btnSave"
+                android:text="저장"
+                android:textColor="#4169E1"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:padding="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</layout>
